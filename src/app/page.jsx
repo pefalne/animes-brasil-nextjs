@@ -28,8 +28,13 @@ export default function Home() {
                   <strong>Professor:</strong> Marcos <br/>
                   <strong>Aluno:</strong> Pedro Francisco Alves Neto - "B" -<strong>01864946</strong>
                 </Subtitle>
+
+
             
       </Container>
+      
+ <img src="https://jornalismorio.espm.br/wp-content/uploads/2021/12/confira-agora-os-25-melhores-animes-que-ja-foram-criados-1.jpg" />
+
     </>
   );
 }
