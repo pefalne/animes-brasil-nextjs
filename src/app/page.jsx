@@ -15,8 +15,14 @@ export default function Home() {
             Explore, descubra e compartilhe seus animes favoritos.
           </Subtitle>
 
-          <Title>Aula Prática — Fork + Codespaces + Deploy na Vercel (Next.js)</Title>
-          <Subtitle>Atividade realizada em sala de aula na Uninassau - 04-11-2025 - Professor Marcos - Aluno Pedro Francisco Alves Neto - 01864946</Subtitle>
+              <section>
+                <Title as="h2">Aula Prática — Fork, Codespaces e Deploy na Vercel (Next.js)</Title>
+                <Subtitle>
+                  <strong>Atividade:</strong> Aula prática,turma "B" desenvolvida em sala na <em>Uninassau</em> — <strong>04/11/2025</strong> <br/>
+                  <strong>Professor:</strong> Marcos <br/>
+                  <strong>Aluno:</strong> Pedro Francisco Alves Neto — <strong>01864946</strong>
+                </Subtitle>
+              </section>
 
           {/* <ButtonWrapper>
             <CadastrarButton href="/animes/novo">
