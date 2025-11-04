@@ -13,12 +13,12 @@ export default function Header() {
     <>
       <HeaderContainer>
         <HeaderContent>
-          <Logo href="/">Animes Brasil</Logo>
+          <Logo href="/">Projeto em Aula "Animes Brasil"</Logo>
 
           <Nav>
-            <NavLink href="/">Home</NavLink>
-            <NavLink href="/animes">Animes</NavLink>
-            <NavLink href="/animes/novo">Cadastrar</NavLink>
+            <NavLink href="/">Início</NavLink>
+            <NavLink href="/animes">Lista de Animes</NavLink>
+            <NavLink href="/animes/novo">Cadastro</NavLink>
 
             <LoginButton onClick={() => setShowLogin(true)}>
               <FaUserCircle size={26} />
@@ -32,9 +32,8 @@ export default function Header() {
   );
 }
 
-// 💅 Estilos do Header
 const HeaderContainer = styled.header`
-  background-color: #2875f0ff;
+  background-color: #6aa3ffff;
   color: white;
   padding: 1rem 2rem;
   position: fixed;
@@ -42,7 +41,7 @@ const HeaderContainer = styled.header`
   left: 0;
   width: 100%;
   z-index: 100;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.2);
   box-sizing: border-box;
 `;
 
@@ -58,7 +57,7 @@ const HeaderContent = styled.div`
 
 const Logo = styled(Link)`
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 900;
   color: #000000ff;
   text-decoration: none;
 
@@ -71,7 +70,7 @@ const Nav = styled.nav`
   display: flex;
   align-items: center;
   gap: 1.5rem;
-  flex-wrap: wrap; /* evita que o conteúdo estoure em telas pequenas */
+  flex-wrap: wrap;
 `;
 
 const NavLink = styled(Link)`

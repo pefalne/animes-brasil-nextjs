@@ -10,26 +10,25 @@ export default function Home() {
       <Header /> {/* ✅ adiciona o cabeçalho fixo */}
       <Container>
         <Content>
-          <Title>Página dedicada a fãs de animes! 🎌</Title>
+          <Title>Página principal de cadastro de animes! 🎌</Title>
           <Subtitle>
             Explore, descubra e compartilhe seus animes favoritos.
           </Subtitle>
 
-              <section>
-                <Title as="h2">Aula Prática — Fork, Codespaces e Deploy na Vercel (Next.js)</Title>
-                <Subtitle>
-                  <strong>Atividade:</strong> Aula prática,turma "B" desenvolvida em sala na <em>Uninassau</em> — <strong>04/11/2025</strong> <br/>
-                  <strong>Professor:</strong> Marcos <br/>
-                  <strong>Aluno:</strong> Pedro Francisco Alves Neto — <strong>01864946</strong>
-                </Subtitle>
-              </section>
-
-          {/* <ButtonWrapper>
+          {<ButtonWrapper>
             <CadastrarButton href="/animes/novo">
-              + Cadastrar Anime
-            </CadastrarButton>
-          </ButtonWrapper> */}
+              + Cadastrar novo Anime
+             </CadastrarButton>
+          </ButtonWrapper>}
         </Content>
+
+                <Title>Aula Prática — Fork, Codespaces e Deploy na Vercel (Next.js)</Title>
+                <Subtitle>
+                  <strong>Atividade:</strong> Aula prática desenvolvida em sala na <em>Uninassau</em> — <strong>04/11/2025</strong> <br/>
+                  <strong>Professor:</strong> Marcos <br/>
+                  <strong>Aluno:</strong> Pedro Francisco Alves Neto - "B" -<strong>01864946</strong>
+                </Subtitle>
+            
       </Container>
     </>
   );
