@@ -1,3 +1,5 @@
+> Repositório migrado de `pedroalves-ads-uninassau` para `pefalne` em 01/12/2026, com todo o histórico de commits.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
